@@ -1,3 +1,9 @@
+## 팀원 소개
+**Cola: [Github Link](https://github.com/bcad1591)**  
+**Dori: [Github Link](https://github.com/kimyouknow)**
+
+<br />
+
 ## 브랜치 구조
 ```directory
 .
@@ -7,6 +13,8 @@
    │    └── dori
    └── demo
 ```
+
+<br />
 
 ## Commit Type
 
@@ -20,3 +28,5 @@
 | `Test`     | 테스트 코드 작성                              |
 | `Chore`    | 소스 코드를 건들지 않는 작업 (빌드 업무 수정) |
 | `Design`   | 디자인 (스토리 보드) 작업                     |
+
+<br />
