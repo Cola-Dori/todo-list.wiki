@@ -1,8 +1,6 @@
-# Ground Rule
+# 팀원 소개
 
-## 팀원 소개
-
-### FE
+## FE
 **Cola: [Github Link](https://github.com/bcad1591)**  
 **Dori: [Github Link](https://github.com/kimyouknow)**
 
@@ -38,4 +36,6 @@
 
 <br />
 
-## 
+## 코드 리뷰 간격
+- 기능 개발(혹은 더 짧은 간격)단위
+- 가능한 한 많이 하기
