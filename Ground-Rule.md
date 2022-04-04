@@ -1,4 +1,6 @@
 ## 팀원 소개
+
+### FE
 **Cola: [Github Link](https://github.com/bcad1591)**  
 **Dori: [Github Link](https://github.com/kimyouknow)**
 
