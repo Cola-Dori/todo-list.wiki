@@ -15,6 +15,9 @@
    │    └── dori
    └── demo
 ```
+- `team29`: rebase로 upstream과 동기화
+- `dev-FE`: upstream의 `team29`로 PR을 보내기 위해 cola, dori 브랜치를 합침
+- `cola`, `dori`: 기능 개발 후 리뷰와 회고 및 `dev-FE`로 합침
 
 <br />
 
