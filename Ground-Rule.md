@@ -38,13 +38,24 @@
 
 ## 이슈 템플릿 
 
+```
+## 목적
+이슈를 생성한 목적
 
+## 상세 내용
+해당 이슈에 대한 상세한 정보(context)
 
+## 참고사항
+```
 
 <br />
 
 ## pr 템플릿
 
+```
+Type: <description> <#issue number>
+// 예시: Feat: webpack설정 #3
+```
 
 <br />
 
