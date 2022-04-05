@@ -50,6 +50,13 @@
 
 <br />
 
+## Feature브랜치 이름 템플릿
+
+```
+description <#issue>
+// 예시: webpack-config#3
+```
+
 ## pr 템플릿
 
 ```
