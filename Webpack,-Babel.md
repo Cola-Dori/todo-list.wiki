@@ -106,7 +106,7 @@ $ npm i -D core-js@3
 ```
 변환하고자 하는 최신 문법이 과거의 문법과 대응이 되면 상관없지만, 대응되는 과거의 문법이 없을 수도 있다. 이럴 때 최신 문법의 기능을 함수로 정의한 폴리필이라는 "코드 조각"을 추가하여 문제를 해결할 수 있다.
 
-다음은 폴리필과 프리셋의 타겟 브라우저를 적용한 바벨 설정 파일이다.
+다음은 폴리필과 프리셋의 타겟 브라우저를 적용한 바벨 설정 파일이다. 한국에서 점유율이 0.5%보다 높고, 지원이 중단되지 않은 브라우저에 지원될 수 있도록 `@babel/preset-env`를 적용시킨다. 또한, `"debug": true`를 사용하면 폴리필과 변환에 사용한 플러그인 목록, 타겟 브라우저 목록을 콘솔에서 확인할 수 있다.
 ```json
 // babel.config.json
 {
@@ -114,9 +114,14 @@ $ npm i -D core-js@3
     [
       "@babel/preset-env",
       {
-        "targets" :  ["> 0.5%, not dead"],
+        "targets" :  {
+          "browsers": [
+            "> 0.5% in KR, not dead"
+          ],
+        }
         "useBuiltIns" : "usage",
-        "corejs" : {"version": 3, "proposals": true }
+        "corejs" : {"version": 3, "proposals": true },
+        "debug": true
       }
     ]
   ]
