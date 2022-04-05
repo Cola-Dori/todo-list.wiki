@@ -1,5 +1,12 @@
-📁 Directory
-📒 JavaScript
+📁 Directory  
+
+📕 config  
+
+📜 html  
+📘 css  
+📒 JavaScript 
+
+📄 docs (readme...)
 
 ```Directory
 .                        
@@ -12,10 +19,10 @@
 ├── 📁 styles
 │   ├── 📁 scss
 │   └── main.scss
-├── package-lock.json
-├── package.json
-├── babel.config.json
-├── index.html       
-├── webpack.config.js
-└── README.md
+├── 📕 package-lock.json
+├── 📕 package.json
+├── 📕 babel.config.json     
+├── 📕 webpack.config.js
+├── 📜 index.html  
+└── 📄 README.md
 ```
