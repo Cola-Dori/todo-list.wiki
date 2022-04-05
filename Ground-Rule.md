@@ -54,7 +54,7 @@
 
 ```
 description <#issue>
-// 예시: webpack-config#3
+// 예시: feature-webpack-config#3
 ```
 
 ## pr 템플릿
