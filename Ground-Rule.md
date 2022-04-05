@@ -34,6 +34,10 @@
 | `Chore`    | 소스 코드를 건들지 않는 작업 (빌드 업무 수정) |
 | `Design`   | 디자인 (스토리 보드) 작업                     |
 
+## 커밋 컨벤션
+
+
+
 <br />
 
 ## 이슈 템플릿 
@@ -53,7 +57,7 @@
 ## Feature브랜치 이름 템플릿
 
 ```
-description <#issue>
+feature-description-<#issue>
 // 예시: feature-webpack-config#3
 ```
 
