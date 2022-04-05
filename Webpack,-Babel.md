@@ -127,3 +127,12 @@ $ npm i -D core-js@3
   ]
 }
 ```
+
+<br />
+
+## Reference
+https://www.npmjs.com/package/webpack-dev-server
+https://webpack.js.org/configuration/dev-server/#devserverdevmiddleware
+https://webpack.kr/configuration/dev-server/#root
+https://babeljs.io/docs/en/babel-preset-env#debug
+https://webpack.kr/concepts/hot-module-replacement
