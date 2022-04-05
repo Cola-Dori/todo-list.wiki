@@ -1,12 +1,11 @@
+## Template
+
 📁 Directory  
-
-📕 config  
-
-📜 html  
+📕 config   
 📘 css  
 📒 JavaScript 
-
-📄 docs (readme...)
+📜 html 
+📄 docs
 
 ```Directory
 .                        
