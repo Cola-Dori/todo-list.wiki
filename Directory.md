@@ -1,4 +1,6 @@
-📒
+📁 Directory
+📒 JavaScript
+
 ```Directory
 .                        
 ├── 📁 assets           
