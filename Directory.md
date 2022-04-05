@@ -12,13 +12,12 @@
 .                        
 ├── 📁 assets           
 │   └── 📁 images       
-├── 📁 dist             
-├── 📁 node_modules      
+├── 📁 dist        
 ├── 📁 src
 │   └── 📁 utils
 ├── 📁 styles
 │   ├── 📁 scss
-│   └── main.scss
+│   └── 📘 main.scss
 ├── 📕 package-lock.json
 ├── 📕 package.json
 ├── 📕 babel.config.json     
