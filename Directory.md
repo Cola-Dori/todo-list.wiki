@@ -15,6 +15,7 @@
 ├── 📁 dist        
 ├── 📁 src
 │   └── 📁 utils
+│       └── 📒 utils.js
 ├── 📁 styles
 │   ├── 📁 scss
 │   └── 📘 main.scss
