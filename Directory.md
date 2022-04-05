@@ -3,7 +3,7 @@
 📁 Directory  
 📕 config   
 📘 css  
-📒 JavaScript 
+📒 JavaScript  
 📜 html  
 📄 docs  
 
