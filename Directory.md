@@ -4,8 +4,8 @@
 📕 config   
 📘 css  
 📒 JavaScript 
-📜 html 
-📄 docs
+📜 html  
+📄 docs  
 
 ```Directory
 .                        
