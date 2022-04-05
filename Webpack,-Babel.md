@@ -96,6 +96,8 @@ $ npm i -D @babel/preset-env
 
 기본적으로 바벨이 제공하는 플러그인이 여러개 있는데, 그중 `@babel/preset-env`는 ECMAScript2015+를 변환할 때 사용한다. 옛날에는 변환하려는 문법이 출시된 ECMAScript버전마다 다른 종류의 플러그인을 사용해야 했지만, 지금은 `@babel/preset-env`로 통합되었다.
 
+<br />
+
 ### 폴리필
 
 사용한 폴리필: `core-js@3`
