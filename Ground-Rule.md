@@ -9,7 +9,7 @@
 ## 브랜치 구조
 ```directory
 .
-└── team-29
+└── team29
    ├── dev-FE
    │    ├── cola
    │    └── dori
