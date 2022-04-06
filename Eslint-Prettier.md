@@ -8,7 +8,7 @@ ESLint는 ECMAScript/JavaScript 코드에서 발견된 패턴을 식별하고 �
 
 ESLint는 스타일 가이드를 좀 더 편리하게 적용하기 위해 사용하기도 하는데, 외부에 공개되어 많은 개발자가 사용 중인 [Airbnb Style Guide](https://github.com/airbnb/javascript), [Google Style Guide](https://github.com/google/eslint-config-google) 등이 있다.
 
-```json
+```js
 {
   "extends": "eslint:recommended",
   "env": {
@@ -51,7 +51,7 @@ ESLint는 스타일 가이드를 좀 더 편리하게 적용하기 위해 사용
 
 Prettier is an opinionated code formatter
 
-```json
+```js
 {
   "arrowParens": "avoid", // 화살표 함수 괄호 사용 방식
   "trailingComma": "es5", // 여러 줄을 사용할 때, 후행 콤마 사용 방식
@@ -78,7 +78,7 @@ eslint와 prettier를 같이 사용하려면 아래에 써있는 npm 라이브�
 
 뒤에 오는 설정이 앞을 덮어쓰기때문에 꼭 prettier가 뒤로 와야 한다.
 
-```json
+```js
 {
   "extends": [
     "some-other-config-you-use",
