@@ -8,20 +8,39 @@
 
 ## 브랜치 구조
 ```directory
+
+하나의 팀인 경우
 .
 └── team29
-   ├── dev-FE
-   │    ├── cola
-   │    └── dori
-   └── demo
+     ├── dev
+     │    ├── cola
+     │    └── dori
+     └── demo
+
+
+여러 팀인 경우
+.
+└── team29
+     ├── dev
+     │    ├── dev-FE 
+     │    │    ├── cola
+     │    │    └── dori
+     │    └── dev-BE
+     │         ├── ??
+     │         └── ??
+     └── demo
+
 ```
-- `team29`: rebase로 upstream과 동기화
-- `dev-FE`: upstream의 `team29`로 PR을 보내기 위해 `cola`, `dori` 브랜치를 합침
-- `cola`, `dori`: 기능 개발 후 리뷰와 회고 및 `dev-FE`로 합침
+- `team29`: rebase로 `upstream/team29`와 동기화
+
+- `dev`: `upstream/team29`로 PR을 보내기 위해 `cola`와 `dori` 브랜치를 병합 (현재 적용한 브랜치 룰)
+  - `dev-**`: 여러 클래스에서 협업하는 경우, 각 팀마다 `dev`의 하위 브랜치 `dev-**`를 만들고,  
+              그 하위 브랜치로 기능 개발 브랜치를 인원별로 생성한다.  
+  - 각 팀별로 기능 개발이 완료되면 팀 단위로 `dev-**`로 병합 후, 최종적으로 `dev`로 병합하여 PR을 보낸다.
 
 <br />
 
-## Commit Type
+## Commit Convention
 
 | 커밋 타입  | 설명                                          |
 | ---------- | --------------------------------------------- |
@@ -34,18 +53,10 @@
 | `Chore`    | 소스 코드를 건들지 않는 작업 (빌드 업무 수정) |
 | `Design`   | 디자인 (스토리 보드) 작업                     |
 
-
-<br />
-
-## 커밋 컨벤션
-
-
-
 <br />
 
 ## 이슈 템플릿 
-
-```
+```issue
 ## 목적
 이슈를 생성한 목적
 
