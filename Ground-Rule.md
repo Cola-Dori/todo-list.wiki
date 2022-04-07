@@ -8,28 +8,17 @@
 
 ## 브랜치 구조
 ```directory
-
-하나의 팀인 경우
+# 여러 팀인 경우
 .
 └── team29
      ├── dev
-     │    ├── cola
-     │    └── dori
-     └── demo
-
-
-여러 팀인 경우
-.
-└── team29
-     ├── dev
-     │    ├── dev-FE 
-     │    │    ├── cola
-     │    │    └── dori
-     │    └── dev-BE
+     │    ├── dev-FE
+     │    │    ├── FE-feature
+     │    │    └── FE-feature
+     │    └── dev-BE 
      │         ├── ??
      │         └── ??
      └── demo
-
 ```
 - `team29`: rebase로 `upstream/team29`와 동기화
 
