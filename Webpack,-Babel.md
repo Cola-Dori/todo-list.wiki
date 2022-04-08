@@ -31,6 +31,8 @@ TypeScript -> JavaScript로의 변환을 제공하는 로더나, JavaScript에 B
 $ npm i -D sass-loader css-loader file-loader babel-loader
 ```
 
+- Webpack v5 이후로는 `file-loader`, `url-loader` 불필요
+
 <br />
 
 ### 플러그인
